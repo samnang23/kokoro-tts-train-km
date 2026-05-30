@@ -18,12 +18,29 @@ classifiers = [
 ]
 requires-python = ">=3.10, <3.14"
 dependencies = [
+    "accelerate>=1.13.0",
+    "einops>=0.8.2",
+    "einops-exts>=0.0.4",
+    "gradio>=6.15.2",
     "huggingface_hub",
+    "librosa>=0.11.0",
     "loguru",
+    "matplotlib>=3.10.9",
     "misaki[en,de]>=0.9.4",
+    "monotonic-align",
+    "munch>=4.0.0",
+    "nltk>=3.9.4",
     "numpy",
+    "pandas>=2.3.3",
+    "pydub>=0.25.1",
+    "pyyaml>=6.0.2",
+    "soundfile>=0.13.1",
+    "tensorboard>=2.20.0",
     "torch",
-    "transformers"
+    "torchaudio==2.6.0",
+    "tqdm>=4.67.1",
+    "transformers",
+    "khmerphonemizer",
 ]
 
 [project.scripts]
@@ -41,3 +58,4 @@ Upstream = "https://github.com/hexgrad/kokoro"
 
 [tool.uv.sources]
 misaki = { git = "https://github.com/semidark/misaki.git", branch = "main" }
+monotonic-align = { git = "https://github.com/resemble-ai/monotonic_align.git" }
